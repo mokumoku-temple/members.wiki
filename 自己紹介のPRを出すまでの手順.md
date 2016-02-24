@@ -1,0 +1,1 @@
+members を `fork` して 自分の自己紹介.md を作成してPullrequest出すまでの手順
