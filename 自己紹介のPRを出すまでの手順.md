@@ -1,1 +1,1 @@
-members を `fork` して 自分の自己紹介.md を作成してPullrequest出すまでの手順
+fork -> 自分のとこでNew file or Upload files。そのあとPull Request出せば大丈夫です!
