@@ -21,4 +21,6 @@ https://infinite-badlands-25460.herokuapp.com/
 - `#question_js` JSに関する質問はこちら
 - `#question_rails` Rails(Ruby)に関する質問はこちら
 
-## その他チャンネル
+## もくもく会用チャンネル(開催ごとに作成してます)
+- `mokumoku_front_**` フロントエンドもくもく会用
+- `mokumoku_rails_**` Railsもくもく会用
