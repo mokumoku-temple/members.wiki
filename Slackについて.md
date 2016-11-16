@@ -13,7 +13,7 @@ https://infinite-badlands-25460.herokuapp.com/
 - `#general` デフォルトで全員にNotificationが届くようになっているので雑談は控えてください
 
 ## 雑談用チャンネル
-- `#random` ネイティブアプリをいれてる方はNotifcationOFFにするのがおすすめです
+- [#random](https://mokumoku-temple.slack.com/messages/random/) ネイティブアプリをいれてる方はNotifcationOFFにするのがおすすめです
 
 ## 各質問用チャンネル 
 - `#question` なんでも質問どうぞ
