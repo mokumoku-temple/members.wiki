@@ -7,13 +7,13 @@ https://infinite-badlands-25460.herokuapp.com/
 # チャンネルの使い方について
 
 ## 告知用チャンネル
-- #general - デフォルトで全員にNotificationが届くようになっているので雑談は控えてください
+- `#general` デフォルトで全員にNotificationが届くようになっているので雑談は控えてください
 
 ## 雑談用チャンネル
-#random - ネイティブアプリをいれてる方はNotifcationOFFにするのがおすすめです
+- `#random` ネイティブアプリをいれてる方はNotifcationOFFにするのがおすすめです
 
 ## 各質問用チャンネル 
-- #question - なんでも質問どうぞ
-- #question_css - CSSに関する質問はこちら
-- #question_js - JSに関する質問はこちら
-- #question_rails - Rails(Ruby)に関する質問はこちら
+- `#question` なんでも質問どうぞ
+- `#question_css` CSSに関する質問はこちら
+- `#question_js` JSに関する質問はこちら
+- `#question_rails` Rails(Ruby)に関する質問はこちら
