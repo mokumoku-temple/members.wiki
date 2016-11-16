@@ -24,3 +24,7 @@ https://infinite-badlands-25460.herokuapp.com/
 ## もくもく会用チャンネル(開催ごとに作成してます)
 - `mokumoku_front_**` フロントエンドもくもく会用
 - `mokumoku_rails_**` Railsもくもく会用
+
+## kaneco とは
+- Ruboty製のBotです。 chiastolite さんのご好意で動いています。
+ - @kaneco で話しかけると返事をしてくれます。かわいい。
