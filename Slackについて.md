@@ -6,6 +6,8 @@ https://infinite-badlands-25460.herokuapp.com/
 
 # チャンネルの使い方について
 
+チャンネルの作成はご自由に:smiley:
+
 ## 告知用チャンネル
 - `#general` デフォルトで全員にNotificationが届くようになっているので雑談は控えてください
 
@@ -17,3 +19,5 @@ https://infinite-badlands-25460.herokuapp.com/
 - `#question_css` CSSに関する質問はこちら
 - `#question_js` JSに関する質問はこちら
 - `#question_rails` Rails(Ruby)に関する質問はこちら
+
+## その他チャンネル
