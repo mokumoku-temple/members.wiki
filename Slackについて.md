@@ -6,7 +6,8 @@ https://infinite-badlands-25460.herokuapp.com/
 
 # チャンネルの使い方について
 
-チャンネルの作成はご自由に:smiley:
+- チャンネルの作成はご自由に:smiley:
+- 長期間使われていないチャンネルは適当なタイミングでarchiveします。ご了承ください。
 
 ## 告知用チャンネル
 - `#general` デフォルトで全員にNotificationが届くようになっているので雑談は控えてください
