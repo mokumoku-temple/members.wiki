@@ -26,5 +26,5 @@ https://infinite-badlands-25460.herokuapp.com/
 - `mokumoku_rails_**` Railsもくもく会用
 
 ## kaneco とは
-- Ruboty製のBotです。 chiastolite さんのご好意で動いています。
+- [Ruboty](https://github.com/r7kamura/ruboty) 製のBotです。 chiastolite さんのご好意で動いています。
  - @kaneco で話しかけると返事をしてくれます。かわいい。
