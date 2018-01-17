@@ -28,3 +28,4 @@ https://frontend-temple.connpass.com/event/76735/
 
 ### その他
 * murokaco
+* takf
