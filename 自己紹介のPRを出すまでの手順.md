@@ -1,5 +1,5 @@
 # 大まかな流れ
-(自己紹介リポジトリ)[https://github.com/mokumoku-temple/members]　をForkし、自分のリポジトリとして自己紹介.mdを作成・編集してから `mokumoku-temple/members` に `Pull Request` を出してください。
+[自己紹介リポジトリ](https://github.com/mokumoku-temple/members)　をForkし、自分のリポジトリとして自己紹介.mdを作成・編集してから `mokumoku-temple/members` に `Pull Request` を出してください。
 
 * 直接こちらのリポジトリにpushはできません。
 
