@@ -1,1 +1,13 @@
-fork -> 自分のとこでNew file or Upload files。そのあとPull Request出せば大丈夫です!
+# 大まかな流れ
+(自己紹介リポジトリ)[https://github.com/mokumoku-temple/members]　をForkし、自分のリポジトリとして自己紹介.mdを作成・編集してから `mokumoku-temple/members` に `Pull Request` を出してください。
+
+* 直接こちらのリポジトリにpushはできません。
+
+## 1.Forkする
+![](https://user-images.githubusercontent.com/1035673/36016758-d6552c76-0db7-11e8-8935-e91c2085ccd6.png)
+(自己紹介リポジトリ)[https://github.com/mokumoku-temple/members] を任意のディレクトリにForkする。
+
+## 2.自己紹介.mdを作成・編集してcommitする
+
+
+## 3.Pushする
