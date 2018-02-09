@@ -10,11 +10,11 @@
 ![](https://user-images.githubusercontent.com/1035673/36016758-d6552c76-0db7-11e8-8935-e91c2085ccd6.png)
 [自己紹介リポジトリ](https://github.com/mokumoku-temple/members)　を任意のディレクトリにForkする。
 
-## 2.自己紹介.mdを作成・編集してcommitする
+## 2.自己紹介.mdを作成(コピー)・編集してcommitする
 先ほどのディレクトリに移動する
 
 ```
-cd {members}
+cd /{さっきForkしたリポジトリ}
 ```
 
 _template.md をコピーする
