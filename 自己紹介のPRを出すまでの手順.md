@@ -8,7 +8,7 @@
 
 ## 1.Forkする
 ![](https://user-images.githubusercontent.com/1035673/36016758-d6552c76-0db7-11e8-8935-e91c2085ccd6.png)
-[自己紹介リポジトリ](https://github.com/mokumoku-temple/members)　を任意のディレクトリにForkする。
+[自己紹介リポジトリ](https://github.com/mokumoku-temple/members)　をForkボタンを押してForkする。
 
 ## ローカルにcloneする
 
@@ -26,10 +26,24 @@ cd /[repository]
 _template.md をコピーする
 
 ```
-cp _template.md [@yourID].md
+cp _template.md [yourID].md
 ```
 
+commitする
+```
+git commit -am "Create [yourID]"
+```
 * 編集はお好きなエディタでお好きなようにどうぞ！
 * 編集前に他の人の自己紹介を参考になさるのおすすめです
+* コミットコメントは例です
 
 ## 3.Pushする
+
+```
+git push origin [your-repository]
+```
+
+## PullRequestを作成する
+Githubの自分のリポジトリのページ右上にある `Pull Request` ボタンを押してPRを出す。
+
+おしまいです！
